@@ -1,0 +1,59 @@
+p {
+    font-family: Roboto;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.vidio-title {
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+    text-align: left;
+    width: 300px;
+    line-height: 24px;
+    margin-bottom: 5px;
+}
+
+.vidio-stats {
+    font-size: 14px;
+    color: #666;
+    text-align: left;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.Author {
+    font-size: 14px;
+    color: #333;
+    text-align: left;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.vidio-description {
+    font-size: 14px;
+    color: #555;
+    width: 300px;
+    line-height: 20px;
+    margin-bottom: 30px;
+}
+
+.apple-text {
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+    width: 300px;
+    margin-bottom: 20px;
+    background-color: red;
+    padding: 13px;
+}
+
+.shop-link {
+    color: #ffffff;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.shop-link:hover {
+    text-decoration: underline;
+}

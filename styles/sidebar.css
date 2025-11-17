@@ -1,0 +1,16 @@
+.sidebar {
+    position: fixed;
+    top: 55px;
+    left: 0;
+    bottom: 0;
+    background-color: white;
+    width: 72px;
+}
+
+.sidebar-link {
+    height: 80px;
+}
+
+.sidebar-link:hover {
+    background-color: rgb(234, 234, 234);
+}

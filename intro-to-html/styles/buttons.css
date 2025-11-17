@@ -1,0 +1,62 @@
+    .subs-button {
+      background-color: red;
+      border: none;
+      color: white;
+      padding: 15px 32px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 16px;
+      margin: 4px 2px;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    .subs-button:hover {
+      opacity: 0.8;
+    }
+
+    .subs-button:active {
+      opacity: 0.6;
+    }
+
+    .join-button {
+      background-color: rgb(255, 255, 255);
+      border: 2px solid rgb(36, 187, 237);
+      color: rgb(36, 187, 237);
+      padding: 13px 32px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 16px;
+      margin: 4px 2px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .join-button:hover {
+      background-color: rgb(36, 187, 237);
+      color: white;
+    }
+
+    .join-button:active {
+      background-color: rgb(36, 187, 237);
+      color: white;
+      opacity: 0.6;
+    }
+
+    .tweet-button {
+      background-color: rgb(29, 161, 242);
+      border: none;
+      border-radius: 50px;
+      color: white;
+      padding: 16px 32px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 16px;
+      margin: 4px 2px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .tweet-button:hover {
+      box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    }  
